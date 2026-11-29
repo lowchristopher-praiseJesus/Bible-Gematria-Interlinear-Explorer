@@ -34,7 +34,8 @@
         27,
         13,
         14,
-        22
+        22,
+        40
       ]
     },
     {
@@ -88,10 +89,39 @@
     },
     {
       "id": "church-hypocrites",
-      "title": "What about hypocrites in the church?",
-      "blurb": "Why frauds in the pulpit don't disprove Jesus, and why he was the first to call them out.",
+      "title": "Aren't Christians hypocrites and judgmental?",
+      "blurb": "Why frauds in the pulpit don't disprove Jesus, and why telling someone they're wrong can be the most loving thing you do.",
       "shorts": [
-        31
+        31,
+        34
+      ]
+    },
+    {
+      "id": "who-is-jesus",
+      "title": "Who is Jesus?",
+      "blurb": "Why Jesus can't be just a good teacher, why his claims came with credentials, and why he isn't one road among many.",
+      "shorts": [
+        33,
+        38,
+        37
+      ]
+    },
+    {
+      "id": "faith-and-reason",
+      "title": "Is faith reasonable?",
+      "blurb": "Why faith is trust built on evidence, why truth isn't whatever you want it to be, and why reason itself points beyond chemistry.",
+      "shorts": [
+        32,
+        39,
+        36
+      ]
+    },
+    {
+      "id": "meaning-of-life",
+      "title": "What is life for?",
+      "blurb": "Why piling up things can't be the point if this life is all there is, and what a life well spent actually leaves behind.",
+      "shorts": [
+        35
       ]
     }
   ],
@@ -1414,6 +1444,412 @@
         }
       ],
       "thumbnail": "/apologetics/thumbs/31.jpg"
+    },
+    "32": {
+      "number": 32,
+      "subject": "Reason and Faith",
+      "title": "Isn't Faith Just Blind Belief? The Ice Road",
+      "youtube_id": "0OCtNrIHQNI",
+      "summary": "\"Faith? That's believing without evidence.\" The professor taps the board: Mark Twain, \"Faith is believing what you know ain't so.\" The whole hall laughs. Except Walt, the retired ice-road trucker in the back row.\n\"Ever drive across a frozen lake?\" \"Why would I?\" \"Thirty tons. Nineteen seventy-nine.\"\n\n🚛 Every winter, Walt's crew drilled the ice before a single truck rolled. Drill. Measure. Forty inches. Then drive.\n🙃 One rookie skipped the drill. \"Looks solid to me.\" His pickup spent the spring at the bottom of the lake.\nWalt crossed that lake four hundred times and never got his boots wet.\n\nYou see, Walt never just hoped the ice would hold. He knew how thick it was. Then he trusted it with his life.\n\n📖 That's the Bible's word for faith:\n• Pistis: trust, confidence, faithfulness. In Acts 17:31 the same word means \"proof\" or \"assurance.\"\n• Luke says he \"carefully investigated everything from the beginning\" (Luke 1:1–4)\n• Paul lists more than five hundred witnesses, \"most of whom are still alive\" (1 Corinthians 15:6). In other words, go and ask them.\n• John says he wrote \"so that you may believe\" (John 20:30–31). The evidence comes first, then the trust.\n\nBlind faith is the rookie. Biblical faith is the drill.\n\n\"How do you know it'll hold?\"\n\"I checked. Then I drove.\"\n\nWhat would you need to check before you'd trust it? 👇",
+      "fiction_note": null,
+      "script": "\"Faith? That's believing without evidence.\"\nThe professor tapped the board. Mark Twain: \"Faith is believing what you know ain't so.\" The whole hall laughed. Except Walt, the retired ice-road trucker in the back row.\n\"Ever drive across a frozen lake?\"\n\"Why would I?\"\n\"Thirty tons. Nineteen seventy-nine.\"\nEvery winter, Walt's crew drilled the ice before a single truck rolled. Drill. Measure. Forty inches. Then drive.\nOne rookie skipped the drill. \"Looks solid to me.\" His pickup spent the spring at the bottom of the lake. Walt crossed that lake four hundred times. Never got his boots wet.\nYou see, Walt never just hoped the ice would hold. He knew how thick it was. Then he trusted it with his life.\nThat's the Bible's word for faith. Pistis. Trust in someone who has proven reliable. Luke says he investigated everything carefully. Paul lists five hundred witnesses, most still alive. Go and ask them yourself.\nBlind faith is the rookie. Biblical faith is the drill.\nThat night, the professor stood alone at the edge of the frozen lake. Walt's truck rumbled past.\n\"How do you know it'll hold?\"\n\"I checked,\" Walt said. \"Then I drove.\"\n",
+      "further_reading": [
+        {
+          "text": "Luke 1:1–4",
+          "refs": [
+            "LUK 1:1-4"
+          ]
+        },
+        {
+          "text": "John 20:30–31",
+          "refs": [
+            "JHN 20:30-31"
+          ]
+        },
+        {
+          "text": "Acts 17:31",
+          "refs": [
+            "ACT 17:31"
+          ]
+        },
+        {
+          "text": "1 Corinthians 15:3–8",
+          "refs": [
+            "1CO 15:3-8"
+          ]
+        },
+        {
+          "text": "Hebrews 11:1",
+          "refs": [
+            "HEB 11:1"
+          ]
+        },
+        {
+          "text": "John Lennox, Gunning for God (2011), ch. 2",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, The Reason for God (2008)",
+          "refs": []
+        },
+        {
+          "text": "J.P. Moreland, Love Your God with All Your Mind (1997)",
+          "refs": []
+        },
+        {
+          "text": "Alister McGrath, Mere Apologetics (2012)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/32.jpg"
+    },
+    "33": {
+      "number": 33,
+      "subject": "Divine Claims",
+      "title": "Anyone Can Say They're God, Right? Doctor on Board",
+      "youtube_id": "0iLgfjP1g-0",
+      "summary": "\"Jesus said he was God? So does the guy on my bus.\" The late-night host gets his laugh. Except Grace, the retired flight attendant in the front row.\n\"Ever heard, 'Is there a doctor on board?'\" \"Sure.\" \"Nineteen eighty-eight. Two men stood up.\"\n\n✈️ Row fourteen. A passenger collapsed.\n🗣️ The first man shouted, \"I'm a doctor! I'm a doctor!\" and fanned him with a magazine.\n🩺 The second man said nothing. He opened a bag, found a pulse, and got him breathing. By landing, the man was sitting up, asking for peanuts.\nGuess which one Grace believed.\n\nYou see, claims are cheap. Credentials aren't.\n\n📖 Jesus knew that:\n• In a packed house in Capernaum, he told a paralyzed man, \"Your sins are forgiven.\" The scholars grumbled: \"Who can forgive sins but God alone?\" Anyone can say that. Nobody can check.\n• So he said something you could check: \"Get up and walk.\" The man picked up his mat and walked out in front of everyone (Mark 2:1–12).\n• Jesus predicted his own execution and his rising again, more than once (Mark 8:31; 9:31; 10:33–34).\n• On the third day, the tomb was empty (Mark 16; Luke 24; John 20; 1 Corinthians 15:3–8).\n\n\"So, the guy on my bus?\"\n\"Ask him to walk out of a tomb.\"\n\nWhat would it take for you to believe a claim that big? 👇",
+      "fiction_note": null,
+      "script": "\"Jesus said he was God? So does the guy on my bus.\"\nThe late-night host got his laugh. Except Grace, the retired flight attendant in the front row.\n\"Ever heard, 'Is there a doctor on board?'\"\n\"Sure.\"\n\"Nineteen eighty-eight. Two men stood up.\"\nRow fourteen. A passenger collapsed. The first man shouted, \"I'm a doctor! I'm a doctor!\" and fanned him with a magazine. The second man said nothing. He opened a bag, found a pulse, and got him breathing. By landing, the man was sitting up, asking for peanuts.\nGuess which one Grace believed.\nYou see, claims are cheap. Credentials aren't.\nJesus knew that. In a packed house, he told a paralyzed man, \"Your sins are forgiven.\" The scholars grumbled. Anyone can say that. Nobody can check.\nSo he said something you could check. \"Get up and walk.\"\nAnd the man carried his own mat out the door.\nThen Jesus predicted his own execution, and the day he'd walk out of the grave. Three days later, the tomb was empty.\nThe host leaned in, quiet now.\n\"So, the guy on my bus?\"\nGrace smiled. \"Ask him to walk out of a tomb.\"\n",
+      "further_reading": [
+        {
+          "text": "Mark 2:1–12",
+          "refs": [
+            "MRK 2:1-12"
+          ]
+        },
+        {
+          "text": "Mark 8:31",
+          "refs": [
+            "MRK 8:31"
+          ]
+        },
+        {
+          "text": "John 10:30–38",
+          "refs": [
+            "JHN 10:30-38"
+          ]
+        },
+        {
+          "text": "1 Corinthians 15:3–8",
+          "refs": [
+            "1CO 15:3-8"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, Book 2, ch. 3",
+          "refs": []
+        },
+        {
+          "text": "Gary Habermas & Michael Licona, The Case for the Resurrection of Jesus (2004)",
+          "refs": []
+        },
+        {
+          "text": "N.T. Wright, The Resurrection of the Son of God (2003)",
+          "refs": []
+        },
+        {
+          "text": "Richard Bauckham, Jesus and the Eyewitnesses (2006)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/33.jpg"
+    },
+    "34": {
+      "number": 34,
+      "subject": "Christian Love",
+      "title": "Can You Love Me and Say I'm Wrong? The Red Flag",
+      "youtube_id": "LtjXK0fN_vU",
+      "summary": "\"If you loved me, you'd approve of me.\" The influencer says it to two million followers. Except Marisol, the retired lifeguard on the bench behind him.\n\"Ever been yelled at by a lifeguard?\" \"Rude.\" \"Nineteen eighty-five. Red flag day.\"\n\n🏖️ A tourist in neon trunks walked past her tower. \"Rip current!\" she yelled. He waved her off. \"Don't tell me what to do.\"\n🙂 She could have smiled and let him swim. That would have been polite.\n🏊‍♀️ Instead she ran into the surf and dragged him back by his neon trunks. He called her every name in the book. Then he coughed up half the ocean.\n🎂 The next summer, he brought his kids to meet her.\n\nYou see, love isn't a warm feeling.\n\n📖 The Bible's word is agape: choosing someone's good, even when it costs you.\n• Love \"does not rejoice at wrongdoing, but rejoices with the truth\" (1 Corinthians 13:6)\n• \"Speaking the truth in love\" (Ephesians 4:15)\n• \"While we were still sinners, Christ died for us\" (Romans 5:8)\n• Jesus did both. A woman was dragged before a mob. He sent the mob home. \"Neither do I condemn you.\" Then, \"Go, and sin no more.\" (John 8:1–11)\n\nDignity and truth. Not one or the other.\n\n\"So you'd yell at me?\"\n\"Honey, I'd swim out.\"\n\nWho in your life cared enough to tell you the truth? 👇",
+      "fiction_note": null,
+      "script": "\"If you loved me, you'd approve of me.\"\nThe influencer said it to two million followers. Except Marisol, the retired lifeguard on the bench behind him.\n\"Ever been yelled at by a lifeguard?\"\n\"Rude.\"\n\"Nineteen eighty-five. Red flag day.\"\nA tourist in neon trunks walked past her tower. \"Rip current!\" she yelled. He waved her off. \"Don't tell me what to do.\"\nShe could have smiled and let him swim. That would have been polite. Instead she ran into the surf and dragged him back by his neon trunks. He called her every name in the book. Then he coughed up half the ocean.\nThe next summer, he brought his kids to meet her.\nYou see, love isn't a warm feeling. The Bible's word is agape. Choosing someone's good, even when it costs you.\nJesus did both. A woman was dragged before a mob. He sent the mob home. \"Neither do I condemn you.\" Then, \"Go, and sin no more.\"\nDignity and truth. Not one or the other.\nThe influencer turned and looked at the water. A red flag snapped in the wind.\n\"So you'd yell at me?\"\n\"Honey,\" Marisol said, \"I'd swim out.\"\n",
+      "further_reading": [
+        {
+          "text": "1 Corinthians 13",
+          "refs": [
+            "1CO 13:1"
+          ]
+        },
+        {
+          "text": "Ephesians 4:15",
+          "refs": [
+            "EPH 4:15"
+          ]
+        },
+        {
+          "text": "Romans 5:8",
+          "refs": [
+            "ROM 5:8"
+          ]
+        },
+        {
+          "text": "John 8:1–11",
+          "refs": [
+            "JHN 8:1-11"
+          ]
+        },
+        {
+          "text": "Matthew 22:37–40",
+          "refs": [
+            "MAT 22:37-40"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, The Four Loves (1960)",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, The Reason for God (2008)",
+          "refs": []
+        },
+        {
+          "text": "Rebecca McLaughlin, Confronting Christianity (2019)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/34.jpg"
+    },
+    "35": {
+      "number": 35,
+      "subject": "Materialism and Purpose",
+      "title": "If This Life Is All, Why Not Get Rich? The U-Haul",
+      "youtube_id": "meOFfFeS168",
+      "summary": "\"Most toys at the end wins.\" The money coach yells it to a packed arena. Except Eddie, the old hearse driver in row one.\n\"Son, ever seen a hearse pull a U-Haul?\"\n\n🚗 1996. Eddie drove the richest man in town. Twelve cars. A yacht called Winner. A mansion on the hill.\n🔑 At the graveside, his sons fought over the yacht keys before the casket was even lowered. Nobody cried. The lawyers stayed for lunch.\n🍲 The next week, Eddie drove Miss Ada, the school cook. The line went around the block. Grown men she'd fed for free when they were broke.\n\nYou see...\n\n🌾 Jesus told of a rich man who built bigger barns. That night God said, \"You fool. This night your soul is required of you.\" (Luke 12:16–21)\n🛏️ Money can buy a bed, but not sleep. A house, but not a home. Followers, but not friends.\n💰 \"Do not lay up for yourselves treasures on earth, where moth and rust destroy… but lay up for yourselves treasures in heaven.\" (Matthew 6:19–21)\n📦 \"We brought nothing into the world, and we cannot take anything out of the world.\" (1 Timothy 6:7)\n\nEverything you stack up stays behind. Only what you give away goes on ahead.\n\n\"So who wins?\"\n\"Son, I've driven the winners. They all left the toys behind.\"\n\nWhat's one thing you're building that will outlast you? 👇",
+      "fiction_note": null,
+      "script": "\"Most toys at the end wins.\"\nThe money coach yelled it to a packed arena. Except Eddie, the old hearse driver in row one.\n\"Son, ever seen a hearse pull a U-Haul?\"\nThe crowd laughed.\n\"Nineteen ninety-six. I drove the richest man in town.\"\nTwelve cars. A yacht called Winner. A mansion on the hill.\nAt the graveside, his sons fought over the yacht keys before the casket was even lowered. Nobody cried. The lawyers stayed for lunch.\nThe next week, I drove Miss Ada, the school cook. The line went around the block. Grown men she'd fed for free when they were broke.\nYou see, Jesus told of a rich man who built bigger barns. That night God said, \"You fool. This night your soul is required of you.\"\nMoney can buy a bed, but not sleep. A house, but not a home. Followers, but not friends.\nEverything you stack up stays behind. The title. The balance. Only what you give away goes on ahead.\nThe coach glanced back at his slide.\n\"So who wins?\"\nEddie held up his keys. \"Son, I've driven the winners. They all left the toys behind.\"\n",
+      "further_reading": [
+        {
+          "text": "Luke 12:13–34",
+          "refs": [
+            "LUK 12:13-34"
+          ]
+        },
+        {
+          "text": "Matthew 6:19–34",
+          "refs": [
+            "MAT 6:19-34"
+          ]
+        },
+        {
+          "text": "Ecclesiastes 2:1–11",
+          "refs": [
+            "ECC 2:1-11"
+          ]
+        },
+        {
+          "text": "1 Timothy 6:6–19",
+          "refs": [
+            "1TI 6:6-19"
+          ]
+        },
+        {
+          "text": "Mark 8:36",
+          "refs": [
+            "MRK 8:36"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, \"Hope\" (1952)",
+          "refs": []
+        },
+        {
+          "text": "Randy Alcorn, The Treasure Principle (2001)",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, Counterfeit Gods (2009)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/35.jpg"
+    },
+    "36": {
+      "number": 36,
+      "subject": "Evolutionary Naturalism",
+      "title": "Can Evolution Alone Explain Reason? The Rockslide",
+      "youtube_id": "aN5IbK1DRgo",
+      "summary": "\"Your brain is just chemistry.\" The professor says it to a packed lecture hall. Except Gus, the retired road surveyor in the back row.\n\"Then why should I believe you?\"\n\n🏔️ 1983. A rockslide buried Route Nine.\n⚪ When the dust settled, a line of white rocks had landed in the road, spelling out ROAD OPEN.\n🔑 The rookie laughed. \"Well, the mountain says it's open.\" He reached for his keys.\n🧢 \"Kid, the mountain doesn't know anything. It just fell.\" Even if it's right, it's right by accident.\n\nYou see...\n\n🧠 If blind nature built your brain only to survive, it was built to keep you alive, not to find truth.\n✉️ Darwin himself called it a \"horrid doubt\": \"Would any one trust in the convictions of a monkey's mind, if there are any convictions in such a mind?\" (letter to William Graham, 3 July 1881)\n🧮 A calculator made by a mudslide might show four. You still couldn't trust it.\n🔁 And if your mind can't be trusted, neither can the argument that your mind is just chemistry.\n📜 Reason only makes sense if it came from Reason. \"In the beginning was the Word [Logos].\" (John 1:1)\n\n\"So my argument refutes itself?\"\n\"Professor, I wouldn't drive on it.\"\n\nDo you trust your own reasoning? Why? 👇",
+      "fiction_note": null,
+      "script": "\"Your brain is just chemistry.\"\nThe professor said it to a packed lecture hall. Except Gus, the retired road surveyor in the back row.\n\"Then why should I believe you?\"\nSilence.\n\"Nineteen eighty-three. A rockslide buried Route Nine.\"\nWhen the dust settled, a line of white rocks had landed in the road, spelling out ROAD OPEN.\nThe rookie laughed. \"Well, the mountain says it's open.\" He reached for his keys.\nI said, \"Kid, the mountain doesn't know anything. It just fell.\"\nEven if it's right, it's right by accident.\nYou see, if blind nature built your brain only to survive, it was built to keep you alive, not to find truth. Darwin himself called it a horrid doubt. Would anyone trust the convictions of a monkey's mind?\nA calculator made by a mudslide might show four. You still couldn't trust it.\nAnd if your mind can't be trusted, neither can the argument that your mind is just chemistry.\nReason only makes sense if it came from Reason. \"In the beginning was the Word.\"\nThe professor looked down at his notes.\n\"So my argument refutes itself?\"\nGus shrugged. \"Professor, I wouldn't drive on it.\"\n",
+      "further_reading": [
+        {
+          "text": "C.S. Lewis, Miracles, ch. 3 \"The Cardinal Difficulty of Naturalism\" (1947)",
+          "refs": []
+        },
+        {
+          "text": "Alvin Plantinga, Where the Conflict Really Lies (2011)",
+          "refs": []
+        },
+        {
+          "text": "Victor Reppert, C.S. Lewis's Dangerous Idea (2003)",
+          "refs": []
+        },
+        {
+          "text": "Thomas Nagel, Mind and Cosmos (2012)",
+          "refs": []
+        },
+        {
+          "text": "Charles Darwin, letter to W. Graham, 3 July 1881 (Darwin Correspondence Project, DCP-LETT-13230)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/36.jpg"
+    },
+    "37": {
+      "number": 37,
+      "subject": "Religious Pluralism",
+      "title": "Isn't It Arrogant to Say Jesus Is the Only Way? The Loose Elephant",
+      "youtube_id": "bqlonSjMyxE",
+      "summary": "\"Every religion is the same elephant.\" The yoga guru says it to a festival crowd. Except Dot, the retired zookeeper at the smoothie stand.\n\"Honey, who told you it was an elephant?\"\n\n🐘 1979. Dot's elephant, Peanut, got loose.\n☎️ The phones lit up. One caller swore she went north, to the river. Another said south, to the mall. A third said she was hiding in his garage.\n🙂 Everyone was sincere. Everyone was nice. They couldn't all be right.\n🍩 She was at the bakery, eating the doughnuts. All of them. Sprinkles on her trunk.\n\nYou see...\n\n👁️ The blind men story only works because the storyteller sees the whole elephant. So the guru is claiming the very view he says nobody has.\n⚖️ And religions don't just touch different parts. They say opposite things.\n• Pantheistic traditions: God is an impersonal force.\n• Islam: God is one person, never three.\n• Christianity: God became a man, died, and rose.\n✝️ Either Jesus walked out of that tomb, or he didn't. \"If Christ has not been raised, your faith is futile.\" (1 Corinthians 15:17)\n\nYou can love every caller and still follow the tracks.\n\n\"So who's right?\"\n\"Check which one left an empty tomb.\"\n\nCan two opposite claims both be true? 👇",
+      "fiction_note": null,
+      "script": "\"Every religion is the same elephant.\"\nThe yoga guru said it to a festival crowd. Except Dot, the retired zookeeper at the smoothie stand.\n\"Honey, who told you it was an elephant?\"\n\"Nineteen seventy-nine. Our elephant, Peanut, got loose.\"\nThe phones lit up. One caller swore she went north, to the river. Another said south, to the mall. A third said she was hiding in his garage.\nEveryone was sincere. Everyone was nice. They couldn't all be right.\nShe was at the bakery, eating the doughnuts. All of them. Sprinkles on her trunk.\nYou see, the blind men story only works because the storyteller sees the whole elephant. So the guru is claiming the very view he says nobody has.\nAnd religions don't just touch different parts. They say opposite things. One says God is an impersonal force. One says God is one person, never three. Christianity says God became a man, died, and rose.\nEither Jesus walked out of that tomb, or he didn't.\nYou can love every caller and still follow the tracks.\nThe guru set down his smoothie.\n\"So who's right?\"\nDot smiled. \"Check which one left an empty tomb.\"\n",
+      "further_reading": [
+        {
+          "text": "John 14:6",
+          "refs": [
+            "JHN 14:6"
+          ]
+        },
+        {
+          "text": "Acts 17:22–31",
+          "refs": [
+            "ACT 17:22-31"
+          ]
+        },
+        {
+          "text": "1 Corinthians 15:3–8, 17",
+          "refs": []
+        },
+        {
+          "text": "Lesslie Newbigin, The Gospel in a Pluralist Society (1989)",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, The Reason for God, ch. 1 (2008)",
+          "refs": []
+        },
+        {
+          "text": "Ravi Zacharias, Jesus Among Other Gods (2000)",
+          "refs": []
+        },
+        {
+          "text": "Harold Netland, Encountering Religious Pluralism (2001)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/37.jpg"
+    },
+    "38": {
+      "number": 38,
+      "subject": "The Identity of Jesus",
+      "title": "Can't Jesus Just Be a Good Teacher? The Man at Window Three",
+      "youtube_id": "_UXzeeK9iJo",
+      "summary": "\"Jesus was a great teacher. Nothing more.\" The author says it at his book signing. Except Marge, the retired bank teller in the front row.\n\"Funny. That's what we said about the man at window three.\"\n\n🏦 1984. A stranger in a wool coat walks up to her window.\n📝 \"Tear up Mr. Kowalski's farm loan. I forgive it.\"\n😂 Kowalski didn't owe this man a dime. He owed the bank. The whole lobby laughed.\n🚪 Only three kinds of men talk like that: a crazy one, a con man, or the man who owns the bank.\n🖼️ Then the manager ran down the stairs. \"Mister Hale! You're early!\" His portrait was hanging over the vault.\n\nYou see...\n\n✝️ Jesus didn't just say \"be kind.\"\n• He forgave sins people had done to someone else (Mark 2:5–7: \"Who can forgive sins but God alone?\").\n• He said, \"Before Abraham was, I am\" (John 8:58).\n• He said he would judge the whole world (Matthew 25:31–46; John 5:22).\n🧱 A man who says that isn't a nice teacher. He's out of his mind, he's lying, or he's exactly who he says he is. \"Nice teacher\" is the one door he never left open.\n\n\"So what did you do?\"\n\"I tore up the loan.\"\n\nWhich door would you open? 👇",
+      "fiction_note": null,
+      "script": "\"Jesus was a great teacher. Nothing more.\"\nThe author said it at his book signing. Except Marge, the retired bank teller in the front row.\n\"Funny. That's what we said about the man at window three.\"\n\"Nineteen eighty-four. A stranger in a wool coat walks up to my window.\"\n\"He says, 'Tear up Mr. Kowalski's farm loan. I forgive it.'\"\nKowalski didn't owe this man a dime. He owed the bank.\nThe whole lobby laughed. The guard reached for the phone.\nOnly three kinds of men talk like that. A crazy one. A con man. Or the man who owns the bank.\nThen the manager came running down the stairs. \"Mister Hale! You're early!\"\nHis portrait was hanging over the vault.\nYou see, Jesus didn't just say \"be kind.\" He forgave sins people did to someone else. He said, \"Before Abraham was, I am.\" He said he'd judge the whole world.\nA man who says that isn't a nice teacher. He's out of his mind, he's lying, or he's exactly who he says he is.\n\"Nice teacher\" is the one door he never left open.\nThe author closed his book.\n\"So what did you do?\"\nMarge smiled. \"I tore up the loan.\"\n",
+      "further_reading": [
+        {
+          "text": "Mark 2:1–12",
+          "refs": [
+            "MRK 2:1-12"
+          ]
+        },
+        {
+          "text": "John 8:58",
+          "refs": [
+            "JHN 8:58"
+          ]
+        },
+        {
+          "text": "John 5:22–23",
+          "refs": [
+            "JHN 5:22-23"
+          ]
+        },
+        {
+          "text": "Matthew 25:31–46",
+          "refs": [
+            "MAT 25:31-46"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, Book 2, ch. 3 \"The Shocking Alternative\" (1952)",
+          "refs": []
+        },
+        {
+          "text": "Peter Kreeft & Ronald Tacelli, Handbook of Christian Apologetics, ch. 7 (1994)",
+          "refs": []
+        },
+        {
+          "text": "Michael Bird et al., How God Became Jesus (2014)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/38.jpg"
+    },
+    "39": {
+      "number": 39,
+      "subject": "Epistemology",
+      "title": "Isn't Truth Just What's True for You? The Wrong Side of the Saw",
+      "youtube_id": "TYCbdgmv7zE",
+      "summary": "\"There's no such thing as truth.\" The guru says it from his hammock at his forest retreat. Except Hank, the old lumberjack splitting firewood.\n\"Is that true?\"\n\n🌳 1974. The new foreman, Dewey, climbs the big oak.\n🪚 He sits out on a limb and starts sawing. Between himself and the trunk.\n📣 \"Dewey, you're on the wrong side!\" \"That's YOUR side. Mine's the right side!\"\n🥪 The whole crew stopped to watch. Somebody bet a ham sandwich.\n💦 Three strokes later, Dewey was in the creek. Still holding the saw.\n\nYou see...\n\n🔁 \"There's no absolute truth\" is itself an absolute claim.\n• If it's true, it's false.\n• If it's only \"true for you,\" nobody else has to believe it.\n🪵 Relativism saws off the branch it's sitting on.\n💵 And nobody is a relativist about their paycheck, their pharmacist, or the bridge they drive over.\n🌅 Truth isn't arrogant. It's just the thing that holds you up.\n\n\"Well, that's just your truth.\"\n*Crack.*\n\"Tell it to the branch.\"\n\nHave you ever heard someone say \"that's just your truth\"? 👇",
+      "fiction_note": null,
+      "script": "\"There's no such thing as truth.\"\nThe guru said it from his hammock at his forest retreat. Except Hank, the old lumberjack splitting firewood.\n\"Is that true?\"\n\"Nineteen seventy-four. Our new foreman, Dewey, climbs the big oak.\"\n\"He sits out on a limb and starts sawing. Between himself and the trunk.\"\nWe yelled, \"Dewey, you're on the wrong side!\"\nHe yelled back, \"That's your side. Mine's the right side!\"\nThe whole crew stopped to watch. Somebody bet a ham sandwich.\nHe waved. \"See? Still up here.\"\nThree strokes later, Dewey was in the creek. Still holding the saw.\nYou see, \"there's no absolute truth\" is itself an absolute claim. If it's true, it's false. And if it's only true for you, nobody else has to believe it.\nRelativism saws off the branch it's sitting on.\nAnd nobody is a relativist about their paycheck. Or their pharmacist. Or the bridge they drive over.\nTruth isn't arrogant. It's just the thing that holds you up.\nThe guru leaned back in his hammock.\n\"Well, that's just your truth.\"\nCrack.\nHank kept splitting wood. \"Tell it to the branch.\"\n",
+      "further_reading": [
+        {
+          "text": "Plato, Theaetetus 171a (the same answer to Protagoras, 2,400 years ago)",
+          "refs": []
+        },
+        {
+          "text": "Francis Beckwith & Gregory Koukl, Relativism: Feet Firmly Planted in Mid-Air (1998)",
+          "refs": []
+        },
+        {
+          "text": "Paul Copan, True for You, But Not for Me (rev. 2009)",
+          "refs": []
+        },
+        {
+          "text": "John 18:37–38",
+          "refs": [
+            "JHN 18:37-38"
+          ]
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/39.jpg"
+    },
+    "40": {
+      "number": 40,
+      "subject": "Moral Foundations",
+      "title": "Can't You Be Good Without God? The Borrowed Foundation",
+      "youtube_id": "uA9votJ47mg",
+      "summary": "\"You don't need God to be good.\" The developer says it while cutting the ribbon on his glass tower. Except Bea, the retired building inspector at the curb.\n\"Agreed. Now show me your basement.\"\n\n🏙️ 1981. A builder shows her his penthouse. Marble floors. Lovely tenants. Great parties.\n🕳️ She asks where the foundation is. He laughs: \"Nobody lives in the basement.\"\n🏢 And it stood. For years. Nicest building in town.\n📐 Then she pulled the plans. No pilings. The whole tower was bolted to the old stone church next door.\n⛪ He'd been leaning on the building he said he didn't need.\n\nYou see...\n\n🤝 Nobody's saying atheists can't be good. Plenty put Christians to shame.\n❓ The question isn't whether you DO good. It's what makes good REAL.\n⚗️ If we're only chemistry, helping an old lady across the street and pushing her into traffic are just two reactions. Neither one is wrong. Just different.\n🧭 But you know it's wrong. Everyone does. That knowing has to rest on something real.\n\n\"So what's holding mine up?\"\n\"Ask your neighbor.\"\n\nWhere do you think \"right\" and \"wrong\" come from? 👇",
+      "fiction_note": null,
+      "script": "\"You don't need God to be good.\"\nThe developer said it cutting the ribbon on his glass tower. Except Bea, the retired building inspector at the curb.\n\"Agreed. Now show me your basement.\"\n\"Nineteen eighty-one. A builder shows me his penthouse. Marble floors. Lovely tenants. Great parties.\"\n\"I ask where the foundation is. He laughs. 'Nobody lives in the basement.'\"\nAnd it stood. For years. Nicest building in town. Then I pulled the plans.\nNo pilings. The whole tower was bolted to the old stone church next door.\nHe'd been leaning on the building he said he didn't need.\nYou see, nobody's saying atheists can't be good. Plenty put Christians to shame. The question isn't whether you do good. It's what makes good real.\nIf we're only chemistry, helping an old lady across the street and pushing her into traffic are just two reactions. Neither one is wrong. Just different.\nBut you know it's wrong. Everyone does. That knowing has to rest on something real.\nThe developer looked up at his tower. Then at the church.\n\"So what's holding mine up?\"\nBea nodded at the steeple next door. \"Ask your neighbor.\"\n",
+      "further_reading": [
+        {
+          "text": "Romans 2:14–15 (the law \"written on their hearts\")",
+          "refs": [
+            "ROM 2:14-15"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, Book 1 (1952)",
+          "refs": []
+        },
+        {
+          "text": "William Lane Craig, \"Can We Be Good Without God?\" and Reasonable Faith, ch. 4 (3rd ed., 2008)",
+          "refs": []
+        },
+        {
+          "text": "Richard Dawkins, River Out of Eden (1995): \"no evil and no good, nothing but blind, pitiless indifference\"",
+          "refs": []
+        },
+        {
+          "text": "Erik Wielenberg, Robust Ethics (2014), for a serious atheist reply",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/40.jpg"
     }
   }
 }
