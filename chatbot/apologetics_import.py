@@ -51,7 +51,15 @@ def _item_refs(item: str) -> List[str]:
     return refs
 
 
+# Books with a single chapter, where a bare number ("Jude 22") is a verse.
+_ONE_CHAPTER_BOOKS = {"OBA", "PHM", "2JN", "3JN", "JUD"}
+_BARE_VERSES_RE = re.compile(r"^(?P<book>.+?)\s+(?P<v>\d{1,3}(?:-\d{1,3})?)(?P<note>\s*\([^)]*\))?$")
+
+
 def _single_item_refs(item: str) -> List[str]:
+    bare = _BARE_VERSES_RE.match(item)
+    if bare and _book_usfm(bare.group("book")) in _ONE_CHAPTER_BOOKS:
+        item = f"{bare.group('book')} 1:{bare.group('v')}{bare.group('note') or ''}"
     m = _SCRIPTURE_RE.match(item)
     if not m:
         return []

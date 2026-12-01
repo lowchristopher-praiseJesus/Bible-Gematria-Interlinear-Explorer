@@ -81,3 +81,10 @@ def test_further_reading_semicolon_list_shares_the_book():
     assert [i["refs"] for i in items] == [["DEU 15:12-18", "DEU 23:15-16"], ["EXO 21:2-16"]]
     # A later segment that isn't a bare chapter[:verse] makes the item plain.
     assert parse_further_reading("Romans 1:20; see also Acts 17")[0]["refs"] == []
+
+
+def test_one_chapter_book_bare_number_is_a_verse():
+    # Jude, Obadiah, Philemon, 2 John and 3 John have one chapter, so
+    # "Jude 22" is verse 22, not chapter 22.
+    items = parse_further_reading('Jude 22 ("Be merciful to those who doubt") · Philemon 15-16 · 3 John 4 · Jude 1:3')
+    assert [i["refs"] for i in items] == [["JUD 1:22"], ["PHM 1:15-16"], ["3JN 1:4"], ["JUD 1:3"]]

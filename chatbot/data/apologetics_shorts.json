@@ -14,12 +14,13 @@
     {
       "id": "jesus-rose",
       "title": "Did Jesus rise?",
-      "blurb": "Why the disciples' transformation, the death on the cross, and the eyewitnesses point to a real resurrection.",
+      "blurb": "Why the disciples' transformation, the death on the cross, and the eyewitnesses point to a real resurrection, and why it was no copy of a pagan myth.",
       "shorts": [
         3,
         4,
         5,
-        6
+        6,
+        50
       ]
     },
     {
@@ -52,11 +53,12 @@
     {
       "id": "problem-of-evil",
       "title": "Why does God allow evil?",
-      "blurb": "Why real love needs real freedom, and why the innocent so often suffer for other people's choices.",
+      "blurb": "Why real love needs real freedom, why the innocent so often suffer for other people's choices, and how hardship can make us stronger.",
       "shorts": [
         19,
         20,
-        21
+        21,
+        44
       ]
     },
     {
@@ -90,10 +92,11 @@
     {
       "id": "church-hypocrites",
       "title": "Aren't Christians hypocrites and judgmental?",
-      "blurb": "Why frauds in the pulpit don't disprove Jesus, and why telling someone they're wrong can be the most loving thing you do.",
+      "blurb": "Why frauds in the pulpit don't disprove Jesus, why a church full of sinners is the point, and why telling someone they're wrong can be the most loving thing you do.",
       "shorts": [
         31,
-        34
+        34,
+        47
       ]
     },
     {
@@ -109,11 +112,12 @@
     {
       "id": "faith-and-reason",
       "title": "Is faith reasonable?",
-      "blurb": "Why faith is trust built on evidence, why truth isn't whatever you want it to be, and why reason itself points beyond chemistry.",
+      "blurb": "Why faith is trust built on evidence, why truth isn't whatever you want it to be, and why neither reason nor science leaves God behind.",
       "shorts": [
         32,
         39,
-        36
+        36,
+        43
       ]
     },
     {
@@ -122,6 +126,34 @@
       "blurb": "Why piling up things can't be the point if this life is all there is, and what a life well spent actually leaves behind.",
       "shorts": [
         35
+      ]
+    },
+    {
+      "id": "where-is-god",
+      "title": "Is God really there?",
+      "blurb": "Why God doesn't write his name across the sky, and why it's still worth talking to a God who already knows.",
+      "shorts": [
+        45,
+        46
+      ]
+    },
+    {
+      "id": "faith-struggles",
+      "title": "When faith is hard",
+      "blurb": "Why pain, depression and doubt don't mean your faith is weak, and how God meets you in them.",
+      "shorts": [
+        44,
+        48,
+        49
+      ]
+    },
+    {
+      "id": "faith-and-culture",
+      "title": "Is Christianity out of step with today?",
+      "blurb": "Why grace offers more than cancel culture, and why God's boundaries on sex protect rather than restrict.",
+      "shorts": [
+        41,
+        42
       ]
     }
   ],
@@ -1850,6 +1882,504 @@
         }
       ],
       "thumbnail": "/apologetics/thumbs/40.jpg"
+    },
+    "41": {
+      "number": 41,
+      "subject": "Culture & Redemption",
+      "title": "Don't They Deserve to Be Canceled? The Gold Crack",
+      "youtube_id": "6A1W0AOVKqY",
+      "summary": "\"One bad post. Gone for good.\" The host stamps CANCELED across a stranger's ten-year-old tweet, and the crowd cheers. Except Agnes, the old potter in the front row, turning a bowl with a gold crack.\n\"What do you do with things that break?\"\n\n⚾ 1974. A boy puts a baseball through her shop window and smashes her best bowl.\n🚓 Everyone said: call the cops. Toss the bowl. Broken is broken.\n🧹 She made him sweep up every piece. He worked all summer to pay for that window.\n✨ Then she taught him to mend the bowl with gold. He runs her shop now.\n\nYou see...\n\n⚖️ The crowd gets one thing right. Wrong is wrong. The crack is real.\n🗑️ But a crowd has no gold. No way back. Just the bin.\n✝️ The Gospel says both: you're more broken than you think, and more loved than you ever dared hope.\n📜 The young man who held the coats while Stephen was stoned (Acts 7:58–8:3)? The church didn't cancel him. Paul wrote thirteen letters of the New Testament.\n\nThe screen flickered. Up came the host's own post, from 2011.\n\"Still want the bin?\"\n\nIs there anyone you think is beyond a second chance? 👇",
+      "fiction_note": null,
+      "script": "\"One bad post. Gone for good.\"\nThe host stamped it across a stranger's ten-year-old tweet. The crowd cheered. Except Agnes, the old potter in the front row, turning a bowl with a gold crack.\n\"What do you do with things that break?\"\n\"Nineteen seventy-four. A boy puts a baseball through my shop window. Smashes my best bowl.\"\n\"Everyone said, call the cops. Toss the bowl. Broken is broken.\"\n\"I made him sweep up every piece. He worked all summer to pay for that window.\"\n\"Then I taught him to mend the bowl with gold. He runs my shop now.\"\nYou see, the crowd gets one thing right. Wrong is wrong. The crack is real.\nBut a crowd has no gold. No way back. Just the bin.\nThe Gospel says both. You're more broken than you think. And more loved than you ever dared hope.\nRemember the young man who held the coats while Stephen was stoned? The church didn't cancel him. Paul wrote thirteen letters of the New Testament.\nThe screen flickered. Up came the host's own post, from twenty eleven.\nThe crowd went quiet. He looked at Agnes.\nShe held out the bowl. \"Still want the bin?\"\n",
+      "further_reading": [
+        {
+          "text": "Acts 7:54–8:3 and 9:1–31 (Saul's persecution, conversion, and the church's hesitant welcome)",
+          "refs": []
+        },
+        {
+          "text": "1 Timothy 1:15–16 (\"of whom I am the chief\")",
+          "refs": [
+            "1TI 1:15-16"
+          ]
+        },
+        {
+          "text": "Luke 15 (the prodigal son)",
+          "refs": [
+            "LUK 15:1"
+          ]
+        },
+        {
+          "text": "Luke 19:1–10 (Zacchaeus: grace that leads to restitution)",
+          "refs": [
+            "LUK 19:1-10"
+          ]
+        },
+        {
+          "text": "Tim Keller, The Meaning of Marriage (2011), source of the \"more flawed than we ever dared believe, more loved than we ever dared hope\" line",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/41.jpg"
+    },
+    "42": {
+      "number": 42,
+      "subject": "Sexuality & Dignity",
+      "title": "If It's Consensual, Why the Rules? The Fire Ring",
+      "youtube_id": "16mxKlQ1ogY",
+      "summary": "\"Rules are for scared people.\" The camping influencer kicks over the old stone fire ring and lights his blaze right in the dry grass. Fifty thousand people watching live. Except June, the retired fire lookout, toasting a marshmallow over hers.\n\"Nobody's scared of fire, son. We're scared of where it goes.\"\n\n🌲 1988. A fella on Cedar Ridge says the same thing: \"It's my fire. Who's it hurting?\"\n🌬️ Wind came at midnight. By morning, the whole ridge was black.\n🧢 He never meant to hurt anybody. Fire doesn't care what you meant.\n\nYou see...\n\n📖 The Bible isn't against fire. It has a whole book of love poetry (the Song of Songs).\n🔥 God invented the fire. He also built the fireplace: one man, one woman, a promise for life. A place where the fire keeps a family warm.\n📱 Take it out of the ring, and people made in God's image become kindling. Swiped, used, tossed on the pile.\n🪨 The rules aren't there to put the fire out. They keep it a fire you can sit beside.\n\nThat night, the influencer's blaze was ash. June's ring still glowed.\n\"Mind if I sit?\"\n\"That's what it's for.\"\n\nWhat do you think: are boundaries the opposite of freedom, or what makes it last? 👇",
+      "fiction_note": null,
+      "script": "\"Rules are for scared people.\"\nThe camping influencer kicked over the old stone fire ring and lit his blaze right in the dry grass. Fifty thousand people watching live. Except June, the retired fire lookout, toasting a marshmallow over hers.\n\"Nobody's scared of fire, son. We're scared of where it goes.\"\n\"Nineteen eighty-eight. A fella on Cedar Ridge says the same thing. 'It's my fire. Who's it hurting?'\"\n\"Wind came at midnight. By morning, the whole ridge was black.\"\n\"He never meant to hurt anybody. Fire doesn't care what you meant.\"\nYou see, the Bible isn't against fire. It has a whole book of love poetry. God invented the fire.\nHe also built the fireplace. One man, one woman, a promise for life. A place where the fire keeps a family warm.\nTake it out of the ring, and people made in God's image become kindling. Swiped, used, tossed on the pile.\nThe rules aren't there to put the fire out. They keep it a fire you can sit beside.\nThat night, the influencer's blaze was ash. He was shivering. June's ring still glowed.\n\"Mind if I sit?\"\n\"That's what it's for.\"\n",
+      "further_reading": [
+        {
+          "text": "Genesis 1:27 and 2:24 (made in God's image; \"one flesh\")",
+          "refs": []
+        },
+        {
+          "text": "Song of Songs 8:6–7 (\"set me as a seal upon your heart\")",
+          "refs": [
+            "SNG 8:6-7"
+          ]
+        },
+        {
+          "text": "Proverbs 5:15–19",
+          "refs": [
+            "PRO 5:15-19"
+          ]
+        },
+        {
+          "text": "Matthew 19:4–6",
+          "refs": [
+            "MAT 19:4-6"
+          ]
+        },
+        {
+          "text": "1 Corinthians 6:18–20 and 7:3–5",
+          "refs": []
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, Book 3, ch. 5–6 (\"Sexual Morality,\" \"Christian Marriage\")",
+          "refs": []
+        },
+        {
+          "text": "Christopher West, Fill These Hearts (2012)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/42.jpg"
+    },
+    "43": {
+      "number": 43,
+      "subject": "Science and Faith",
+      "title": "Has Science Made God Obsolete? The Tea Kettle",
+      "youtube_id": "YeuqCF9GRXw",
+      "summary": "\"Science explains everything. God's obsolete.\" The famous physicist says it on a festival stage, his kettle boiling under a thermal camera. Except Opal, the tea lady at the side of the stage, holding two empty cups.\n\"Lovely. So why's the kettle boiling?\"\n\n🔥 \"Gas burns. Heat speeds up the water molecules. They break free as steam.\"\n☕ \"That's how. I asked why.\"\n😂 He laughed. The audience laughed. \"There is no why.\"\n\n🎂 1961. Opal cleaned a university lab. Three professors found a cake on the bench. They weighed it. Measured the sugar. Burned a slice in a flask. Took it apart down to the atoms.\n📝 Twelve pages of notes. Not one line said: it's his birthday, and the cleaner baked it.\n\nYou see...\n\n⚙️ Science is brilliant at HOW. Every gear, every law, every star.\n📜 But a law doesn't make anything. It only describes what's already there.\n🍎 Newton saw it. He discovered the law of gravity, then wrote that \"this most beautiful system of the sun, planets, and comets could only proceed from the counsel and dominion of an intelligent and powerful Being.\"\n🔧 Explaining the engine doesn't get rid of the engineer.\n\nThe kettle whistled. Opal poured two cups.\n\"So who wanted a universe?\"\n\"Now you're asking the right question.\"\n\nCan science answer every kind of question? 👇",
+      "fiction_note": null,
+      "script": "\"Science explains everything. God's obsolete.\"\nThe famous physicist said it on a festival stage, his kettle boiling under a thermal camera. Except Opal, the tea lady at the side of the stage, holding two empty cups.\n\"Lovely. So why's the kettle boiling?\"\n\"Gas burns. Heat speeds up the water molecules. They break free as steam.\"\n\"That's how. I asked why.\"\nHe laughed. The audience laughed. \"There is no why.\"\n\"Nineteen sixty-one. I cleaned a university lab. Three professors found a cake on the bench. They weighed it. Measured the sugar. Burned a slice in a flask. Took it apart down to the atoms.\"\n\"Twelve pages of notes. Not one line said, it's his birthday, and the cleaner baked it.\"\nYou see, science is brilliant at how. Every gear, every law, every star. But a law doesn't make anything. It only describes what's already there.\nNewton saw it. He discovered the law of gravity, then wrote that this beautiful system could only come from an intelligent and powerful Being.\nExplaining the engine doesn't get rid of the engineer.\nThe kettle whistled. Opal poured two cups.\n\"So who wanted a universe?\"\n\"Now you're asking the right question.\"\n",
+      "further_reading": [
+        {
+          "text": "Isaac Newton, Principia, General Scholium (added in the 2nd edition, 1713; English trans. Motte, 1729)",
+          "refs": []
+        },
+        {
+          "text": "John Lennox, God's Undertaker: Has Science Buried God? (2007) and Can Science Explain Everything? (2019), source of the kettle and \"Aunt Matilda's cake\" illustrations this short adapts",
+          "refs": []
+        },
+        {
+          "text": "Alvin Plantinga, Where the Conflict Really Lies (2011)",
+          "refs": []
+        },
+        {
+          "text": "Psalm 19:1",
+          "refs": [
+            "PSA 19:1"
+          ]
+        },
+        {
+          "text": "Romans 1:20",
+          "refs": [
+            "ROM 1:20"
+          ]
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/43.jpg"
+    },
+    "44": {
+      "number": 44,
+      "subject": "Suffering and Growth",
+      "title": "Shouldn't Faith Mean No Pain? The Staked Tree",
+      "youtube_id": "rO_s29GtTTE",
+      "summary": "\"If God loved you, you'd never hurt.\" The wellness preacher says it inside his glass greenhouse, perfect palms behind him. No wind. No bugs. No bad days. Except Amos, the old groundskeeper, pushing a wheelbarrow past the cameras.\n\"Ever stake a tree?\"\n\n🌱 1970. Amos's first sapling, tied to poles on every side. No wind could touch it. It grew tall and straight and handsome.\n✂️ Then he cut the ropes. First breeze, it snapped like a breadstick.\n🌳 The old trees, the ones the storms bent every year? Still standing.\n\nYou see...\n\n🌬️ A tree that never sways never builds the wood to stand. The wind is how it grows strong.\n👶 A parent who blocks every hardship doesn't raise a strong kid. They raise a fragile one.\n✝️ God never calls suffering good. But He doesn't waste it. Paul wrote that \"suffering produces endurance, and endurance produces character, and character produces hope\" (Romans 5:3–4).\n💪 Courage, compassion, perseverance. They don't grow in greenhouses. They grow in the wind.\n\nThat night the storm hit. The greenhouse glass blew in. The preacher ran for the oldest tree in the orchard.\n\"Still standing?\"\n\"Still standing.\"\n\nHas a hard season ever made you stronger? 👇",
+      "fiction_note": null,
+      "script": "\"If God loved you, you'd never hurt.\"\nThe wellness preacher said it inside his glass greenhouse, perfect palms behind him. No wind. No bugs. No bad days. Except Amos, the old groundskeeper, pushing a wheelbarrow past the cameras.\n\"Ever stake a tree?\"\n\"Excuse me?\"\n\"Nineteen seventy. Dad left me the orchard. My first sapling, I tied it to poles on every side. No wind could touch it. Grew tall and straight and handsome. Dad shook his head.\"\n\"Then I cut the ropes. First breeze, it snapped like a breadstick.\"\n\"The old trees? The ones the storms bent every year? Still standing.\"\nYou see, a tree that never sways never builds the wood to stand. The wind is how it grows strong.\nA parent who blocks every hardship doesn't raise a strong kid. They raise a fragile one.\nGod never calls suffering good. But He doesn't waste it. Paul wrote that suffering produces endurance, endurance character, and character, hope.\nCourage, compassion, perseverance. They don't grow in greenhouses. They grow in the wind.\nThat night the storm hit. The greenhouse glass blew in. The preacher ran for the oldest tree in the orchard.\n\"Still standing?\"\n\"Still standing.\"\n",
+      "further_reading": [
+        {
+          "text": "Romans 5:3–5",
+          "refs": [
+            "ROM 5:3-5"
+          ]
+        },
+        {
+          "text": "James 1:2–4",
+          "refs": [
+            "JAS 1:2-4"
+          ]
+        },
+        {
+          "text": "2 Corinthians 4:16–18",
+          "refs": [
+            "2CO 4:16-18"
+          ]
+        },
+        {
+          "text": "Hebrews 12:7–11",
+          "refs": [
+            "HEB 12:7-11"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, The Problem of Pain (1940)",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, Walking with God through Pain and Suffering (2013)",
+          "refs": []
+        },
+        {
+          "text": "On wind and tree strength: tree-care extension guides (e.g. University of Florida IFAS, \"Staking and Guying Trees\") note that trees staked too tightly develop weaker, less tapered trunks, because trunk movement drives \"thigmomorphogenesis,\" the extra wood growth a swaying tree puts on.",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/44.jpg"
+    },
+    "45": {
+      "number": 45,
+      "subject": "Divine Hiddenness",
+      "title": "If God Is Real, Why Hide? The Overalls",
+      "youtube_id": "djk_UXAA2rI",
+      "summary": "\"If God's real, why hide?\" The YouTuber says it under a planetarium dome, laser pointer on the stars. \"One signature up there, in letters a mile high, and I'd believe.\" Except Ruth, the usher with the flashlight, three rows back.\n\"Believe, or obey?\"\n\"Same thing.\"\n\"Not to a woman, it isn't.\"\n\n🏭 1966. Walter owned the biggest factory in town. He came courting Ruth in a mechanic's overalls.\n🚗 Fixed her car. Took her dancing. Brought her mother pie. Six months before she knew who he was.\n💗 \"If he'd pulled up in the Cadillac, I'd have married the Cadillac.\"\n\nYou see...\n\n🔥 If God wrote His name in fire across the sky, nobody could say no. We'd bow like prisoners, not children.\n🧎 Fear can force a knee to bend. It can't make a heart love.\n🌌 So He gave enough light to find Him: a universe, a conscience, an empty tomb. And enough room to walk away. Love needs a door.\n🕯️ Pascal: \"There is enough light for those who only desire to see, and enough obscurity for those who have a contrary disposition.\"\n💍 He's not hiding. He's courting.\n\nThe stars came back on. The YouTuber looked up.\n\"So He came in overalls?\"\n\"A carpenter's, actually.\"\n\nWould a sign in the sky make you love God, or just obey Him? 👇",
+      "fiction_note": null,
+      "script": "\"If God's real, why hide?\"\nThe YouTuber said it under a planetarium dome, laser pointer on the stars. \"One signature up there, in letters a mile high, and I'd believe.\" Except Ruth, the usher with the flashlight, three rows back.\n\"Believe, or obey?\"\n\"Same thing.\"\n\"Not to a woman, it isn't.\"\n\"Nineteen sixty-six. Walter owned the biggest factory in town. He came courting me in a mechanic's overalls. Fixed my car. Took me dancing. Brought my mother pie. Six months before I knew who he was.\"\n\"If he'd pulled up in the Cadillac, I'd have married the Cadillac.\"\nYou see, if God wrote His name in fire across the sky, nobody could say no. We'd bow like prisoners, not children. Fear can force a knee to bend. It can't make a heart love.\nSo He gave enough light to find Him. A universe. A conscience. An empty tomb. And enough room to walk away. Love needs a door.\nPascal said it. Enough light for those who want to see, enough darkness for those who don't.\nHe's not hiding. He's courting.\nThe stars came back on. The YouTuber looked up.\n\"So He came in overalls?\"\n\"A carpenter's, actually.\"\n",
+      "further_reading": [
+        {
+          "text": "Blaise Pascal, Pensées (fragment 149 Lafuma / 430 Brunschvicg)",
+          "refs": []
+        },
+        {
+          "text": "Søren Kierkegaard, Philosophical Fragments (1844), the parable of the king and the humble maiden, which this story adapts",
+          "refs": []
+        },
+        {
+          "text": "J.L. Schellenberg, Divine Hiddenness and Human Reason (1993), the strongest form of the objection",
+          "refs": []
+        },
+        {
+          "text": "Michael Rea, The Hiddenness of God (2018)",
+          "refs": []
+        },
+        {
+          "text": "Mark 6:3 (\"Is not this the carpenter?\")",
+          "refs": [
+            "MRK 6:3"
+          ]
+        },
+        {
+          "text": "Romans 1:20",
+          "refs": [
+            "ROM 1:20"
+          ]
+        },
+        {
+          "text": "Philippians 2:5–8",
+          "refs": [
+            "PHP 2:5-8"
+          ]
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/45.jpg"
+    },
+    "46": {
+      "number": 46,
+      "subject": "Prayer",
+      "title": "Why Pray If God Already Knows? The Sunday Call",
+      "youtube_id": "pviBszjXJzA",
+      "summary": "\"Why pray? God already knows.\" The tech founder says it at his product launch, his app glowing on a giant screen. \"All-knowing. Unchanging. Talking to Him changes nothing. It's like texting someone who already read it.\" Except Earl, front row, retired phone operator, hearing aid whistling.\n\"Ever call your mother?\"\n\"Not often.\"\n\n☎️ 1958. Earl ran the switchboard. Every Sunday, six o'clock, a soldier in Germany called his mom.\n💬 Same words every time: \"I'm okay, Ma. I love you.\"\n👒 She knew what he'd say. She sat by that phone every Sunday anyway. In her church dress.\n\nYou see...\n\n🎰 Prayer isn't telling God news He missed. It's not a vending machine where you put in prayers and get prizes.\n🏠 It's a child calling home. Not to inform. To be near.\n🍷 In Gethsemane, Jesus begged for the cup to pass. Then: \"not my will, but yours\" (Luke 22:42; Mark 14:36).\n🚶 The answer was no. And He walked out of that garden ready for it.\n🙏 Prayer doesn't change God. It changes the one on his knees. It lines his will up with his Father's.\n\nThe founder's phone buzzed. Mom. He reached to decline.\n\"She knows I'm fine.\"\n\"Answer it anyway.\"\n\nWho do you call just to hear their voice? 👇",
+      "fiction_note": null,
+      "script": "\"Why pray? God already knows.\"\nThe tech founder said it at his product launch, his app glowing on a giant screen. \"All-knowing. Unchanging. Talking to Him changes nothing. It's like texting someone who already read it.\" Except Earl, front row, retired phone operator, hearing aid whistling.\n\"Ever call your mother?\"\n\"Not often.\"\n\"Nineteen fifty-eight. I ran the switchboard. Every Sunday, six o'clock, a soldier in Germany called his mom. Same words every time. I'm okay, Ma. I love you.\"\n\"She knew what he'd say. She sat by that phone every Sunday anyway. In her church dress.\"\nYou see, prayer isn't telling God news He missed. It's not a vending machine where you put in prayers and get prizes. It's a child calling home. Not to inform. To be near.\nIn Gethsemane, Jesus begged for the cup to pass. Then: not my will, but yours.\nThe answer was no. And He walked out of that garden ready for it.\nPrayer doesn't change God. It changes the one on his knees. It lines his will up with his Father's.\nThe founder's phone buzzed. Mom. He reached to decline.\n\"She knows I'm fine.\"\n\"Answer it anyway.\"\n",
+      "further_reading": [
+        {
+          "text": "Matthew 6:7–8 (\"your Father knows what you need before you ask him,\" then Jesus teaches the Lord's Prayer anyway)",
+          "refs": [
+            "MAT 6:7-8"
+          ]
+        },
+        {
+          "text": "Luke 22:39–46",
+          "refs": [
+            "LUK 22:39-46"
+          ]
+        },
+        {
+          "text": "Mark 14:32–42",
+          "refs": [
+            "MRK 14:32-42"
+          ]
+        },
+        {
+          "text": "James 4:2",
+          "refs": [
+            "JAS 4:2"
+          ]
+        },
+        {
+          "text": "Philippians 4:6–7",
+          "refs": [
+            "PHP 4:6-7"
+          ]
+        },
+        {
+          "text": "C.S. Lewis, \"The Efficacy of Prayer\" (in The World's Last Night, 1960) and Letters to Malcolm: Chiefly on Prayer (1964)",
+          "refs": []
+        },
+        {
+          "text": "Timothy Keller, Prayer (2014)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/46.jpg"
+    },
+    "47": {
+      "number": 47,
+      "subject": "The Church",
+      "title": "Why Join a Church Full of Hypocrites? The Waiting Room",
+      "youtube_id": "VdrtHjQ7QmE",
+      "summary": "\"Church? Full of hypocrites.\" A hiking influencer says it live from a summit at sunrise, forty thousand viewers watching. \"I worship out here. Trees don't judge. No scandals. No fakes.\" Except Gloria, on the next rock, retired ER nurse, eating a sandwich.\n\"Ever sat in an emergency room?\"\n\"Once. Gross. Everybody was sick.\"\n\n🚑 Thirty-one years at County General, night shift: coughing, bleeding, broken bones.\n🩺 Not one healthy person ever walked through her doors.\n🪑 That's not a scandal. That's a waiting room doing its job.\n\nYou see...\n\n🛥️ If the church claimed to be a club for perfect people, every hypocrite would sink it.\n📜 But Jesus said it first: \"It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners\" (Mark 2:17; Luke 5:31–32), said at a dinner with tax collectors.\n⛪ The church was never a showroom for saints. It's a hospital for patients still healing.\n🥼 Symptoms in the waiting room don't make the Doctor a fraud.\n🏔️ And the mountain is beautiful. It can tell you there's a Healer (Romans 1:20). It can't set a bone.\n\nHe stepped back for one more shot. His ankle rolled.\n\"Need a hand?\"\n\"Is there a hospital nearby?\"\n\"Full of sick people.\"\n\"I'll risk it.\"\n\nWho helped you heal when you were at your worst? 👇",
+      "fiction_note": null,
+      "script": "\"Church? Full of hypocrites.\"\nThe hiking influencer said it live from a summit at sunrise, forty thousand viewers watching. \"I worship out here. Trees don't judge. No scandals. No fakes.\" Except Gloria, on the next rock, retired ER nurse, eating a sandwich.\n\"Ever sat in an emergency room?\"\n\"Once. Gross. Everybody was sick.\"\n\"Thirty-one years, County General, night shift. Coughing, bleeding, broken bones. Not one healthy person ever walked through my doors.\"\n\"That's not a scandal. That's a waiting room doing its job.\"\nYou see, if the church claimed to be a club for perfect people, every hypocrite would sink it. But Jesus said it first: it's not the healthy who need a doctor, but the sick. I didn't come for the righteous. I came for sinners.\nThe church was never a showroom for saints. It's a hospital for patients still healing. Symptoms in the waiting room don't make the Doctor a fraud.\nAnd the mountain is beautiful. It can tell you there's a Healer. It can't set a bone.\nHe stepped back for one more shot. His ankle rolled.\n\"Need a hand?\"\n\"Is there a hospital nearby?\"\n\"Full of sick people.\"\n\"I'll risk it.\"\n",
+      "further_reading": [
+        {
+          "text": "Mark 2:13–17",
+          "refs": [
+            "MRK 2:13-17"
+          ]
+        },
+        {
+          "text": "Luke 5:27–32",
+          "refs": [
+            "LUK 5:27-32"
+          ]
+        },
+        {
+          "text": "Hebrews 10:24–25",
+          "refs": [
+            "HEB 10:24-25"
+          ]
+        },
+        {
+          "text": "1 Corinthians 12:12–27",
+          "refs": [
+            "1CO 12:12-27"
+          ]
+        },
+        {
+          "text": "Romans 1:20",
+          "refs": [
+            "ROM 1:20"
+          ]
+        },
+        {
+          "text": "James 5:16",
+          "refs": [
+            "JAS 5:16"
+          ]
+        },
+        {
+          "text": "Dietrich Bonhoeffer, Life Together (1939)",
+          "refs": []
+        },
+        {
+          "text": "C.S. Lewis, Mere Christianity, Book 4, ch. 10 (\"Nice People or New Men\")",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/47.jpg"
+    },
+    "48": {
+      "number": 48,
+      "subject": "Mental Health and Grace",
+      "title": "Does Depression Mean Weak Faith? The Strongest Heart",
+      "youtube_id": "Yc06uAVUCxg",
+      "summary": "\"Depression means weak faith.\" A conference preacher says it to ten thousand people, a slogan glowing behind him. \"Pray harder. Real believers don't fall apart. Depression is a spiritual problem.\" Except Ruthie, front row, retired cardiac nurse, knitting.\n\"Ever seen a heart attack?\"\n\"On TV.\"\n\n⛪ 1979. Deacon Mills. Strongest faith in the county. He collapsed in the second verse of his favorite hymn.\n💐 At the funeral, nobody said he didn't pray enough. They said his heart was sick.\n\nYou see...\n\n🧠 The brain is an organ too. Trauma and chemistry can wreck a brain the way disease wrecks a heart.\n⚖️ That's not a verdict on your faith. It's a body breaking in a broken world (Romans 8:20–23).\n🍞 Elijah begged God to let him die. God didn't scold him. He sent bread, and let him sleep (1 Kings 19:4–8).\n💛 And when a believer dies by suicide, Paul's promise still stands: neither death nor life, nor anything in all creation, can separate us from the love of God in Christ (Romans 8:38–39).\n☎️ If that's you tonight, tell someone. Call a doctor. That's not weak faith either.\n\nThe preacher reached into his pocket. Blood pressure pills.\n\"Weak faith, Pastor?\"\n\"Course not. It's medicine.\"\n\"So is theirs.\"\n\n🆘 If you're struggling or thinking about suicide, please reach out now. In the US, call or text 988 (Suicide & Crisis Lifeline). In the UK & Ireland, call Samaritans at 116 123. Elsewhere, find a local line at findahelpline.com. If you're in immediate danger, call your local emergency number.\n\nWho checked on you when you couldn't say it out loud? 👇",
+      "fiction_note": null,
+      "script": "\"Depression means weak faith.\"\nThe conference preacher said it to ten thousand people, a slogan glowing behind him. \"Pray harder. Real believers don't fall apart. Depression is a spiritual problem.\" Except Ruthie, front row, retired cardiac nurse, knitting.\n\"Ever seen a heart attack?\"\n\"On TV.\"\n\"Nineteen seventy-nine. Deacon Mills. Strongest faith in our county. Collapsed in the second verse of his favorite hymn. At the funeral, nobody said he didn't pray enough.\"\n\"They said his heart was sick.\"\nYou see, the brain is an organ too. Trauma and chemistry can wreck a brain the way disease wrecks a heart. That's not a verdict on your faith. It's a body breaking in a broken world.\nElijah begged God to let him die. God didn't scold him. He sent bread, and let him sleep.\nAnd when a believer dies by suicide, Paul's promise still stands: neither death nor life, nor anything in all creation, can separate us from the love of God in Christ.\nIf that's you tonight, tell someone. Call a doctor. That's not weak faith either.\nThe preacher reached into his pocket. Blood pressure pills.\n\"Weak faith, Pastor?\"\n\"Course not. It's medicine.\"\n\"So is theirs.\"\n",
+      "further_reading": [
+        {
+          "text": "1 Kings 19:1–18",
+          "refs": [
+            "1KI 19:1-18"
+          ]
+        },
+        {
+          "text": "Psalm 88",
+          "refs": [
+            "PSA 88:1"
+          ]
+        },
+        {
+          "text": "Psalm 42",
+          "refs": [
+            "PSA 42:1"
+          ]
+        },
+        {
+          "text": "Romans 8:18–39",
+          "refs": [
+            "ROM 8:18-39"
+          ]
+        },
+        {
+          "text": "2 Corinthians 1:8–9",
+          "refs": [
+            "2CO 1:8-9"
+          ]
+        },
+        {
+          "text": "Matthew 11:28–30",
+          "refs": [
+            "MAT 11:28-30"
+          ]
+        },
+        {
+          "text": "Kathryn Greene-McCreight, Darkness Is My Dwelling Place (2nd ed., 2015)",
+          "refs": []
+        },
+        {
+          "text": "Ed Welch, Depression: Looking Up from the Stubborn Darkness (2011)",
+          "refs": []
+        },
+        {
+          "text": "Charles Spurgeon's own writing on his depression (\"The Minister's Fainting Fits,\" Lectures to My Students)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/48.jpg"
+    },
+    "49": {
+      "number": 49,
+      "subject": "Doubt and Questioning",
+      "title": "Do Doubts Mean Your Faith Is Weak? The Load Test",
+      "youtube_id": "4TgMxWpVFvU",
+      "summary": "\"Real faith never asks questions.\" A youth-rally preacher shouts it from a stage of hay bales. \"Doubt is weakness! Questions are cracks in your faith! Just believe!\" A girl in the back lowers her hand. Except Frank, the bus driver, retired bridge inspector, sipping coffee.\n\"Ever trusted a bridge?\"\n\"Every day.\"\n\n✂️ 1971. They opened the Millbrook bridge with a ribbon and a prayer. No load test.\n💥 It cracked in a month.\n🚛 The next one, Frank parked forty tons of gravel trucks on it first. Still standing.\n\nYou see...\n\n❓ Honest questions aren't the opposite of faith. Pride is: pride that won't follow the evidence where it leads.\n📜 God says, \"Come now, let us reason together\" (Isaiah 1:18).\n✋ Thomas said he wouldn't believe until he saw the wounds. Jesus didn't throw him out. He came back, held out His hands, and said: \"Put your finger here\" (John 20:24–27).\n🙌 And Thomas, the doubter, said, \"My Lord and my God\" (John 20:28).\n🧪 You don't trust what you're afraid to test. And God is not afraid of your questions.\n\nOn the ride home, the bus slowed at an old wooden bridge. The preacher gripped his seat, knuckles white.\n\"Is that thing safe?\"\nFrank grinned. \"Good question.\"\n\nWhat's the hardest question you've ever asked about God? 👇",
+      "fiction_note": null,
+      "script": "\"Real faith never asks questions.\"\nThe youth-rally preacher shouted it from a stage of hay bales. \"Doubt is weakness! Questions are cracks in your faith! Just believe!\" A girl in the back lowered her hand. Except Frank, the bus driver, retired bridge inspector, sipping coffee.\n\"Ever trusted a bridge?\"\n\"Every day.\"\n\"Nineteen seventy-one. They opened the Millbrook bridge with a ribbon and a prayer. No load test. It cracked in a month. The next one, I parked forty tons of gravel trucks on it first.\"\n\"Still standing.\"\nYou see, honest questions aren't the opposite of faith. Pride is. Pride that won't follow the evidence where it leads.\nGod says, come now, let us reason together. Thomas said he wouldn't believe until he saw the wounds. Jesus didn't throw him out. He came back, held out His hands, and said: put your finger here.\nAnd Thomas, the doubter, said, my Lord and my God.\nYou don't trust what you're afraid to test. And God is not afraid of your questions.\nOn the ride home, the bus slowed at an old wooden bridge. The preacher gripped his seat, knuckles white.\n\"Is that thing safe?\"\nFrank grinned. \"Good question.\"\n",
+      "further_reading": [
+        {
+          "text": "John 20:24–29",
+          "refs": [
+            "JHN 20:24-29"
+          ]
+        },
+        {
+          "text": "Isaiah 1:18",
+          "refs": [
+            "ISA 1:18"
+          ]
+        },
+        {
+          "text": "Mark 9:24 (\"I believe; help my unbelief!\")",
+          "refs": []
+        },
+        {
+          "text": "Jude 22 (\"Be merciful to those who doubt\")",
+          "refs": [
+            "JUD 1:22"
+          ]
+        },
+        {
+          "text": "Acts 17:11 (the Bereans examined the Scriptures daily)",
+          "refs": [
+            "ACT 17:11"
+          ]
+        },
+        {
+          "text": "1 Thessalonians 5:21",
+          "refs": [
+            "1TH 5:21"
+          ]
+        },
+        {
+          "text": "1 Peter 3:15",
+          "refs": [
+            "1PE 3:15"
+          ]
+        },
+        {
+          "text": "Psalm 13",
+          "refs": [
+            "PSA 13:1"
+          ]
+        },
+        {
+          "text": "Os Guinness, God in the Dark (1996; also published as In Two Minds)",
+          "refs": []
+        },
+        {
+          "text": "Gary Habermas, Dealing with Doubt (1990, free online)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/49.jpg"
+    },
+    "50": {
+      "number": 50,
+      "subject": "The Resurrection",
+      "title": "The Resurrection",
+      "youtube_id": null,
+      "summary": "\"Jesus? Just Osiris with better marketing.\" A history YouTuber says it in a museum at midnight, filming beside a golden coffin. \"Dying god. Rising god. Same story, new costume. Christianity just copied Egypt.\" Except Leon, the night guard, retired gravedigger, eating soup.\n\"Ever dug a grave?\"\n\"Ew. No.\"\n\n🪦 Forty years at Holy Cross Cemetery. Nine thousand graves. Every one of them still has somebody in it. That's how graves work.\n🌾 And Osiris never came back to this world. In the myth he goes down to rule the dead. It's a story tied to the Nile flood and the grain coming back each year. Once upon no time at all.\n\nYou see...\n\n📅 Jesus has a date: under Pontius Pilate (Tacitus, Annals 15.44; the \"Pilate Stone\" found at Caesarea in 1961).\n🏙️ A city you can still walk through.\n👥 Named witnesses. Five hundred at once, most still alive when Paul wrote it down (1 Corinthians 15:3–8, usually dated to the early-to-mid 50s AD).\n🕌 Visit Muhammad's tomb in Medina. Confucius's, in Qufu. Occupied, both of them.\n🪨 Christianity bets everything on one empty tomb outside Jerusalem, and on friends who said they touched Him alive (Luke 24:39; John 20:27; 1 John 1:1).\n⚖️ If Jesus stayed dead, Christianity is over (1 Corinthians 15:14–17). If He rose, it changes everything.\n\nThe YouTuber lowered his camera.\n\"Okay. Then where's the body?\"\nLeon smiled. \"Now you're asking the right question.\"\n\nIf you could ask one question at the empty tomb, what would it be? 👇",
+      "fiction_note": null,
+      "script": "\"Jesus? Just Osiris with better marketing.\"\nThe history YouTuber said it in a museum at midnight, filming beside a golden coffin. \"Dying god. Rising god. Same story, new costume. Christianity just copied Egypt.\" Except Leon, the night guard, retired gravedigger, eating soup.\n\"Ever dug a grave?\"\n\"Ew. No.\"\n\"Forty years, Holy Cross Cemetery. Nine thousand graves. Every one of them still has somebody in it. That's how graves work.\"\n\"And Osiris never came back to this world. He went down to rule the dead. A story about the Nile flooding and the grain coming back. Once upon no time at all.\"\nYou see, Jesus has a date. Under Pontius Pilate. A city you can still walk through. Named witnesses. Five hundred at once, most still alive when Paul wrote it down.\nVisit Muhammad's tomb in Medina. Confucius, in Qufu. Occupied, both of them.\nChristianity bets everything on one empty tomb outside Jerusalem, and on friends who said they touched Him alive.\nIf Jesus stayed dead, Christianity is over. If He rose, it changes everything.\nThe YouTuber lowered his camera.\n\"Okay. Then where's the body?\"\nLeon smiled. \"Now you're asking the right question.\"\n",
+      "further_reading": [
+        {
+          "text": "1 Corinthians 15",
+          "refs": [
+            "1CO 15:1"
+          ]
+        },
+        {
+          "text": "Matthew 28:11–15 (the earliest counter-story already assumes the tomb was empty)",
+          "refs": [
+            "MAT 28:11-15"
+          ]
+        },
+        {
+          "text": "Luke 24",
+          "refs": [
+            "LUK 24:1"
+          ]
+        },
+        {
+          "text": "John 20",
+          "refs": [
+            "JHN 20:1"
+          ]
+        },
+        {
+          "text": "N.T. Wright, The Resurrection of the Son of God (2003)",
+          "refs": []
+        },
+        {
+          "text": "Gary Habermas & Michael Licona, The Case for the Resurrection of Jesus (2004)",
+          "refs": []
+        },
+        {
+          "text": "Tryggve Mettinger, The Riddle of Resurrection (2001)",
+          "refs": []
+        },
+        {
+          "text": "Jonathan Z. Smith, \"Dying and Rising Gods,\" Encyclopedia of Religion (1987)",
+          "refs": []
+        }
+      ],
+      "thumbnail": "/apologetics/thumbs/50.jpg"
     }
   }
 }
